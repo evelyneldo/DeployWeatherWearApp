@@ -1,0 +1,134 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: white;
+  text-align: center;
+}
+
+.landing {
+  height: 100vh;
+  background-image: url(./assets/Landingpagebackground.avif);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Dark overlay */
+.landing::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+/* ========== LOGO ========== */
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  opacity: 0.9;
+  z-index: 1;
+}
+
+/* ========== HERO CONTENT ========== */
+.hero {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.lead {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.sub {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.search {
+  position: relative;
+  background: white;
+  border-radius: 40px;
+  width: 90%;
+  max-width: 600px;
+  height: 50px;
+  margin: 0 auto;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: #333;
+  padding-right: 10px; /* small gap before arrow */
+}
+
+.search input::placeholder {
+  color: #888;
+}
+
+.go {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #555;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+}
+
+/* ========== MOBILE VIEW ========== */
+@media (max-width: 600px) {
+  .lead {
+    font-size: 22px;
+  }
+
+  .sub {
+    font-size: 16px;
+  }
+
+  .search {
+    width: 90%;
+    height: 45px;
+  }
+
+  .search input {
+    font-size: 14px;
+  }
+
+  .go {
+    font-size: 20px;
+  }
+
+  .logo {
+    font-size: 12px;
+    left: 20px;
+  }
+}
