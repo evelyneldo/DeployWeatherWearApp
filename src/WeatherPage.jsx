@@ -12,6 +12,10 @@ export default function WeatherPage() {
 
   const city = new URLSearchParams(useLocation().search).get("city");
 
+  const API_BASE = import.meta.env.PROD
+    ? ""
+    : import.meta.env?.VITE_API_BASE || "";
+
   useEffect(() => {
     if (!city) return;
 
@@ -21,10 +25,10 @@ export default function WeatherPage() {
         setErr("");
 
         const curRes = await fetch(
-          `http://localhost:5000/api/current?city=${encodeURIComponent(city)}`
+          `${API_BASE}/api/current?city=${encodeURIComponent(city)}`
         );
         const foreRes = await fetch(
-          `http://localhost:5000/api/forecast?city=${encodeURIComponent(city)}`
+          `${API_BASE}/api/forecast?city=${encodeURIComponent(city)}`
         );
 
         const cur = await curRes.json();
