@@ -1,16 +1,40 @@
-# React + Vite
+ # WeatherWear – Smart Outfit Suggestion App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**WeatherWear** is a modern and stylish web application that suggests what to wear based on real-time weather data.  
+It is built using **React (Vite)** for the frontend and **Node.js (Express)** for the backend, integrating both the **OpenWeatherMap** and **Amadeus APIs** to display live weather, a 5-day forecast, and personalized outfit recommendations for any city.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **City Search** – Enter any city and get real-time weather details.  
+- **Current Weather Display** – Shows temperature, condition, and weather icon.  
+- **Outfit Recommendations** – Suggests clothing based on temperature and weather conditions.  
+- **5-Day Forecast** – Displays forecast with weather icons and outfit tips.  
+- **Responsive Design** – Clean and mobile-friendly layout.  
+- **Updated Look** – Enhanced CSS for a refreshed, modern design.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Area | Technology |
+|------|-------------|
+| Frontend | React (Vite), CSS |
+| Backend | Node.js, Express.js |
+| APIs | OpenWeatherMap, Amadeus API |
+
+---
+
+## Environment Setup
+
+Create a `.env` file inside your backend folder and add your API keys:
+
+```bash
+OPENWEATHER_API_KEY=your_openweathermap_api_key
+AMADEUS_API_KEY=your_amadeus_api_key
+AMADEUS_API_SECRET=your_amadeus_api_secret
+##License
+
+This project was created for learning and portfolio purposes only.
+It is not licensed for commercial or production use.
